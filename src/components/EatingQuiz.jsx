@@ -18,42 +18,42 @@ function EatingQuiz({ onComplete }) {
     {
       q: "Quando você sente vontade de comer, seu estômago está realmente vazio?",
       options: ["Quase nunca. Como mesmo sem fome.", "Às vezes. Mas a vontade vem da mente.", "Geralmente sim. Tenho fome de verdade.", "Não sei identificar."],
-      images: ["https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&h=400&fit=crop"]
+      images: ["/images/late_night_fridge_temptation.png"]
     },
     {
       q: "Em que situações você mais sente vontade de comer?",
       options: ["Quando estou ansiosa, estressada ou triste.", "Durante o dia, normal e natural.", "À noite, quando fico sozinha.", "Quando estou próxima de comida."],
-      images: ["https://images.unsplash.com/photo-1512941691920-25bdb36a5016?w=600&h=400&fit=crop"]
+      images: ["/images/anxiety_and_stress_moment.png"]
     },
     {
       q: "Como você se sente DEPOIS de comer sem realmente estar com fome?",
       options: ["Culpada, arrependida, vazia.", "Saciada e satisfeita.", "Um pouco melhor, mas depois a culpa vem.", "Nem penso sobre isso."],
-      images: ["https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=600&h=400&fit=crop"]
+      images: ["/images/emotional_vs_physical_hunger.png"]
     },
     {
       q: "Você consegue parar de comer quando começa?",
       options: ["Não. Como até ficar muito cheia.", "Consigo parar, mas é difícil.", "Sim, com facilidade.", "Depende do momento."],
-      images: ["https://images.unsplash.com/photo-1560707303-4e980ce876ad?w=600&h=400&fit=crop"]
+      images: ["/images/fullness_and_satisfaction.png"]
     },
     {
       q: "Você come escondido ou discretamente?",
       options: ["Sim, com frequência.", "Às vezes, quando estou em certos estados emocionais.", "Não, como normalmente.", "Prefiro não responder."],
-      images: ["https://images.unsplash.com/photo-1554080221-8da99b39effd?w=600&h=400&fit=crop"]
+      images: ["/images/seeking_comfort_through_food.png"]
     },
     {
       q: "Qual frase melhor descreve você?",
       options: ["Minha mente me leva para comida quando estou ansiosa.", "Meu corpo me pede comida quando precisa de energia.", "Ambas, mas a ansiedade é mais forte.", "Não me identifico com nenhuma."],
-      images: ["https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600&h=400&fit=crop"]
+      images: ["/images/brain_triggers_and_patterns.png"]
     },
     {
       q: "Com que frequência isso acontece?",
       options: ["Quase todos os dias.", "Algumas vezes por semana.", "Ocasionalmente.", "Raramente."],
-      images: ["https://images.unsplash.com/photo-1466195522533-2eb9a0e90e5b?w=600&h=400&fit=crop"]
+      images: ["/images/energy_throughout_the_day.png"]
     },
     {
       q: "O que você gostaria que mudasse?",
       options: ["Entender por que como quando estou ansiosa.", "Ter controle sobre meus impulsos.", "Parar de me sentir culpada.", "Tudo acima."],
-      images: ["https://images.unsplash.com/photo-1488272690155-6cb416b375e9?w=600&h=400&fit=crop"]
+      images: ["/images/finding_inner_calm.png"]
     }
   ]
 
