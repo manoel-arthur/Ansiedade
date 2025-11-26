@@ -86,10 +86,13 @@ function OffersPage({ userInfo, onBack }) {
     <div className="ebook-page">
       {/* HERO SECTION */}
       <section className="hero">
-        <div className="hero-content">
-          <h1 className="headline">{headlines[Math.floor(Math.random() * headlines.length)]}</h1>
-          <p className="subheadline">Um guia simples para identificar gatilhos, controlar impulsos e acalmar a mente em minutos.</p>
-          <p className="hero-text">Para mulheres que comem por ansiedade, estresse ou compulsão noturna.</p>
+        <div className="hero-grid">
+          <div className="hero-content">
+            <h1 className="headline">{headlines[Math.floor(Math.random() * headlines.length)]}</h1>
+            <p className="subheadline">Um guia simples para identificar gatilhos, controlar impulsos e acalmar a mente em minutos.</p>
+            <p className="hero-text">Para mulheres que comem por ansiedade, estresse ou compulsão noturna.</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1544367567-0d0fcf4a6b3f?w=400&h=500&fit=crop" alt="Mulher em paz" className="hero-image" />
         </div>
       </section>
 
@@ -110,19 +113,22 @@ function OffersPage({ userInfo, onBack }) {
       {/* WHY SECTION */}
       <section className="why-section">
         <h2>Por que isso acontece?</h2>
-        <div className="why-content">
-          <div className="why-card">
-            <h3>Não é falta de força de vontade</h3>
-            <p>Você não é fraca. Você não está sendo preguiçosa. Isso é uma resposta emocional real do seu corpo.</p>
+        <div className="why-grid">
+          <div className="why-content">
+            <div className="why-card">
+              <h3>Não é falta de força de vontade</h3>
+              <p>Você não é fraca. Você não está sendo preguiçosa. Isso é uma resposta emocional real do seu corpo.</p>
+            </div>
+            <div className="why-card">
+              <h3>É resposta do cérebro</h3>
+              <p>Quando está ansiosa, seu cérebro procura alívio rápido. E comida dá alívio instantâneo.</p>
+            </div>
+            <div className="why-card">
+              <h3>Você aprende a lidar</h3>
+              <p>Quando você entende o mecanismo, consegue intervir. Simples assim. Mas precisa das ferramentas certas.</p>
+            </div>
           </div>
-          <div className="why-card">
-            <h3>É resposta do cérebro</h3>
-            <p>Quando está ansiosa, seu cérebro procura alívio rápido. E comida dá alívio instantâneo.</p>
-          </div>
-          <div className="why-card">
-            <h3>Você aprende a lidar</h3>
-            <p>Quando você entende o mecanismo, consegue intervir. Simples assim. Mas precisa das ferramentas certas.</p>
-          </div>
+          <img src="https://images.unsplash.com/photo-1543286835-00b4ee482092?w=400&h=500&fit=crop" alt="Compreensão" className="why-image" />
         </div>
       </section>
 
@@ -161,6 +167,7 @@ function OffersPage({ userInfo, onBack }) {
       {/* TESTIMONIALS SECTION */}
       <section className="testimonials-section">
         <h2>Quem já começou, muda</h2>
+        <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=600&h=300&fit=crop" alt="Liberdade" className="testimonials-hero-image" />
         <div className="testimonials-grid">
           {testimonials.map((test, idx) => (
             <div key={idx} className="testimonial-card">
@@ -223,10 +230,15 @@ function OffersPage({ userInfo, onBack }) {
 
       {/* FINAL CTA */}
       <section className="final-cta">
-        <h2>Você não precisa continuar nessa luta sozinha</h2>
-        <p>O primeiro passo é entender. E você consegue fazer isso hoje.</p>
-        <button className="btn-final">QUERO COMEÇAR AGORA</button>
-        <p className="cta-note">Acesso instantâneo • Sem complicações • Dinheiro de volta em 7 dias</p>
+        <div className="final-cta-grid">
+          <img src="https://images.unsplash.com/photo-1488272690155-6cb416b375e9?w=400&h=400&fit=crop" alt="Sucesso" className="final-cta-image" />
+          <div className="final-cta-content">
+            <h2>Você não precisa continuar nessa luta sozinha</h2>
+            <p>O primeiro passo é entender. E você consegue fazer isso hoje.</p>
+            <button className="btn-final">QUERO COMEÇAR AGORA</button>
+            <p className="cta-note">Acesso instantâneo • Sem complicações • Dinheiro de volta em 7 dias</p>
+          </div>
+        </div>
       </section>
 
       {/* BACK BUTTON */}
