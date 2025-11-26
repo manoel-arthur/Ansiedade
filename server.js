@@ -16,23 +16,25 @@ app.post('/api/generate-images', async (req, res) => {
     const { userInfo } = req.body;
 
     // Generate Essential plan image
-    const essentialPrompt = `Create a vibrant, modern image for a digital product called "Plano Essencial" (Essential Plan). The image should feature:
-- A beginner's journey theme with transformation elements
+    const essentialPrompt = `Create a calm, supportive image for a program about managing anxiety-related eating. The image should feature:
+- A journey of healing and self-compassion theme
 - Colors: Purple (#667eea) and Pink (#764ba2) gradients
-- Modern, minimalist style with geometric shapes
-- Include subtle elements like: upward arrows, stars, light rays
+- Modern, minimalist style with natural elements
+- Include subtle elements like: peaceful nature (leaves, calm waters), gentle upward growth, hearts, light
+- Visual metaphor of breaking free from cycles
 - No text on the image, just visual elements
 - 800x600 resolution concept
-- Professional quality, suitable for a sales page`;
+- Calming, supportive tone - suitable for a wellness page`;
 
-    const premiumPrompt = `Create a luxurious, premium image for a digital product called "Plano Premium" (Premium Plan). The image should feature:
-- An advanced/mastery theme with exclusive elements
+    const premiumPrompt = `Create a powerful, empowering image for an advanced program about managing anxiety and emotional eating. The image should feature:
+- A breakthrough/freedom theme with premium, exclusive feel
 - Colors: Gold and Orange gradients (#f093fb to #f5576c)
-- Modern, premium style with sophisticated design
-- Include subtle elements like: crown, trophy, premium badges, light effects
+- Modern, sophisticated style with elements of strength
+- Include subtle elements like: rising sun, growth/metamorphosis, wings, transformation, light breaking through
+- Visual metaphor of liberation and mastery
 - No text on the image, just visual elements
 - 800x600 resolution concept
-- Professional quality, suitable for a high-end sales page`;
+- Inspiring, empowering tone - suitable for a premium wellness program`;
 
     // Generate both images in parallel using Claude's vision capabilities
     const essentialResponse = await anthropic.messages.create({

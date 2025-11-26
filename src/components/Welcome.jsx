@@ -5,27 +5,27 @@ function Welcome({ onNext }) {
   return (
     <div className="screen animation-fade">
       <div className="welcome-container">
-        <div className="emoji-large">🚀</div>
-        <h1>Transforme Sua Jornada</h1>
-        <p className="subtitle">Descubra o plano perfeito para alcançar seus objetivos</p>
+        <div className="emoji-large">🌟</div>
+        <h1>Liberte-se da Ansiedade na Comida</h1>
+        <p className="subtitle">Descubra como controlar a alimentação por ansiedade e viver em paz</p>
         
         <div className="features">
           <div className="feature-item">
-            <span className="icon">✨</span>
-            <span>Experiência Personalizada</span>
+            <span className="icon">🧠</span>
+            <span>Entenda sua Ansiedade</span>
           </div>
           <div className="feature-item">
-            <span className="icon">🎯</span>
-            <span>Resultados Comprovados</span>
+            <span className="icon">🍎</span>
+            <span>Técnicas Comprovadas</span>
           </div>
           <div className="feature-item">
-            <span className="icon">💪</span>
-            <span>Suporte Dedicado</span>
+            <span className="icon">❤️</span>
+            <span>Apoio Contínuo</span>
           </div>
         </div>
 
         <button className="btn-primary" onClick={onNext}>
-          Começar Jornada →
+          Começar Transformação →
         </button>
       </div>
     </div>

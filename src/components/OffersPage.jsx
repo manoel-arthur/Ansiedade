@@ -39,9 +39,9 @@ function OffersPage({ userInfo, onBack }) {
       </div>
 
       <div className="offers-container">
-        <h1>Bem-vindo, <span className="name-highlight">{userInfo.name}</span>! 🎉</h1>
-        <p className="subtitle">Escolha o plano perfeito para sua jornada</p>
-        <p className="social-proof">✨ 10.000+ pessoas já transformaram suas vidas</p>
+        <h1>Parabéns, <span className="name-highlight">{userInfo.name}</span>! 🌟</h1>
+        <p className="subtitle">Seu caminho para liberdade da ansiedade na comida</p>
+        <p className="social-proof">✨ 10.000+ pessoas já recuperaram o controle</p>
 
         {loading ? (
           <div className="loading-state">
@@ -65,13 +65,13 @@ function OffersPage({ userInfo, onBack }) {
               )}
               
               <ul className="features-list">
-                <li>✅ Acesso ao programa base</li>
-                <li>✅ 4 semanas de conteúdo</li>
-                <li>✅ Comunidade online</li>
-                <li>✅ Email de suporte</li>
+                <li>✅ Módulo de autoconhecimento</li>
+                <li>✅ 4 semanas de técnicas essenciais</li>
+                <li>✅ Comunidade de apoio online</li>
+                <li>✅ Suporte por email</li>
               </ul>
               
-              <button className="btn-primary">Começar Agora</button>
+              <button className="btn-primary">Começar Minha Transformação</button>
             </div>
 
             {/* PREMIUM PLAN */}
@@ -86,13 +86,13 @@ function OffersPage({ userInfo, onBack }) {
               
               <ul className="features-list">
                 <li>✅ Tudo do Essencial +</li>
-                <li>✅ 12 semanas de conteúdo</li>
-                <li>✅ Mentorias individuais</li>
+                <li>✅ 12 semanas intensivas</li>
+                <li>✅ Sessões de coaching 1:1</li>
                 <li>✅ Suporte prioritário 24/7</li>
-                <li>✅ Certificado de conclusão</li>
+                <li>✅ Acesso a materiais exclusivos</li>
               </ul>
               
-              <button className="btn-premium">Desbloquear Premium</button>
+              <button className="btn-premium">Ativar Acesso Premium Agora</button>
             </div>
           </div>
         )}

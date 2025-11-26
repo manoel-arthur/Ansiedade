@@ -19,8 +19,8 @@ function NameCollector({ onSubmit, onBack }) {
       </div>
       
       <div className="name-collector">
-        <h2>Bem-vindo! 👋</h2>
-        <p>Como você se chama?</p>
+        <h2>Olá! Tudo bem? 👋</h2>
+        <p>Qual é seu nome?</p>
         
         <form onSubmit={handleSubmit}>
           <input

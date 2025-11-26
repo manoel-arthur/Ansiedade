@@ -13,42 +13,42 @@ function QuizQuestions({ onSubmit, onBack }) {
   const questions = [
     {
       key: 'challenge',
-      title: '🎯 Qual é seu maior desafio agora?',
+      title: '🎯 Qual é seu maior desafio com a comida por ansiedade?',
       options: [
-        'Falta de experiência',
-        'Falta de tempo',
-        'Falta de direção',
-        'Falta de motivação'
+        'Comer sem controle quando ansioso',
+        'Não conseguir parar de pensar em comida',
+        'Culpa após comer por ansiedade',
+        'Ciclos contínuos de ansiedade e comida'
       ]
     },
     {
       key: 'timeAvailable',
-      title: '⏰ Quanto tempo você pode dedicar por semana?',
+      title: '⏰ Quantas horas por semana você pode dedicar?',
       options: [
-        'Menos de 5 horas',
-        '5-10 horas',
-        '10-20 horas',
-        'Mais de 20 horas'
+        'Menos de 3 horas',
+        '3-5 horas',
+        '5-8 horas',
+        'Mais de 8 horas'
       ]
     },
     {
       key: 'experience',
-      title: '💼 Qual é seu nível de experiência?',
+      title: '💭 Há quanto tempo lida com isso?',
       options: [
-        'Iniciante',
-        'Intermediário',
-        'Avançado',
-        'Especialista'
+        'Menos de 1 ano',
+        '1-3 anos',
+        '3-5 anos',
+        'Mais de 5 anos'
       ]
     },
     {
       key: 'motivation',
-      title: '🔥 O que mais te motiva?',
+      title: '💪 O que mais te motiva a mudar?',
       options: [
-        'Crescimento pessoal',
-        'Ganhos financeiros',
-        'Reconhecimento',
-        'Impacto social'
+        'Saúde física',
+        'Bem-estar mental',
+        'Confiança e autoestima',
+        'Qualidade de vida'
       ]
     }
   ]
