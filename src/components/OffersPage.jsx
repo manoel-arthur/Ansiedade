@@ -46,11 +46,7 @@ function OffersPage({ userInfo, onBack }) {
         {loading ? (
           <div className="loading-state">
             <div className="spinner"></div>
-            <p>🎨 Gerando imagens personalizadas...</p>
-          </div>
-        ) : error ? (
-          <div className="error-state">
-            <p>❌ {error}</p>
+            <p>🎨 Preparando sua oferta personalizada...</p>
           </div>
         ) : (
           <div className="plans-grid">
