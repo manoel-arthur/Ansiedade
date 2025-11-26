@@ -348,6 +348,48 @@
   padding: 60px 20px;
 }
 
+.countdown-banner {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.3);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+.countdown-icon {
+  font-size: 1.5rem;
+  margin-right: 10px;
+  display: inline-block;
+  animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.countdown-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.countdown-text strong {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
 .offer-section h2 {
   font-size: 2rem;
   color: #2c1b47;
@@ -356,15 +398,46 @@
   font-weight: 700;
 }
 
+.price-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+}
+
 .price-card {
-  max-width: 500px;
-  margin: 0 auto;
   background: white;
   padding: 40px;
   border-radius: 15px;
   text-align: center;
   box-shadow: 0 10px 30px rgba(102, 126, 234, 0.15);
   border: 2px solid rgba(102, 126, 234, 0.2);
+  transition: all 0.3s ease;
+}
+
+.price-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.25);
+}
+
+.price-card.featured {
+  border: 3px solid #667eea;
+  transform: scale(1.05);
+  box-shadow: 0 15px 45px rgba(102, 126, 234, 0.3);
+}
+
+.price-card.featured:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+
+.discount-label {
+  color: #667eea;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 10px 0 0 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .price-badge {

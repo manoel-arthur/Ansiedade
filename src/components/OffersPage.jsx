@@ -1,8 +1,16 @@
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
 import './OffersPage.css'
 
 function OffersPage({ userInfo, onBack }) {
   const [expandedFaq, setExpandedFaq] = useState(null)
+  const [minutesLeft, setMinutesLeft] = useState(25)
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setMinutesLeft(prev => (prev > 0 ? prev - 1 : 25))
+    }, 60000)
+    return () => clearInterval(interval)
+  }, [])
 
   const headlines = [
     "Pare de comer por ansiedade e recupere o controle da sua mente.",
@@ -182,11 +190,17 @@ function OffersPage({ userInfo, onBack }) {
 
       {/* OFFER SECTION */}
       <section className="offer-section">
+        <div className="countdown-banner">
+          <span className="countdown-icon">⏰</span>
+          <span className="countdown-text">OFERTA ESPECIAL TERMINA EM: <strong>{minutesLeft} minuto{minutesLeft !== 1 ? 's' : ''}</strong></span>
+        </div>
         <h2>Escolha sua opção</h2>
         <div className="price-cards-grid">
           <div className="price-card">
-            <div className="price-badge">Básico</div>
+            <div className="price-badge">🎯 90% OFF</div>
+            <p className="discount-label">Básico</p>
             <div className="price-block">
+              <span className="anchor-price">R$ 99,90</span>
               <span className="current-price">R$ 9,99</span>
               <p className="price-note">Acesso ao guia completo em PDF</p>
             </div>
@@ -195,8 +209,10 @@ function OffersPage({ userInfo, onBack }) {
           </div>
 
           <div className="price-card featured">
-            <div className="price-badge">Recomendado</div>
+            <div className="price-badge">🎯 90% OFF</div>
+            <p className="discount-label">Recomendado</p>
             <div className="price-block">
+              <span className="anchor-price">R$ 199,90</span>
               <span className="current-price">R$ 19,99</span>
               <p className="price-note">Guia + Bônus: 7 dias de desafio</p>
             </div>
