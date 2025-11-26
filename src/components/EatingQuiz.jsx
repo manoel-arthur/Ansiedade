@@ -17,43 +17,35 @@ function EatingQuiz({ onComplete }) {
   const questions = [
     {
       q: "Quando você sente vontade de comer, seu estômago está realmente vazio?",
-      options: ["Quase nunca. Como mesmo sem fome.", "Às vezes. Mas a vontade vem da mente.", "Geralmente sim. Tenho fome de verdade.", "Não sei identificar."],
-      images: ["https://images.unsplash.com/photo-1495195134817-aeb325ef3c4f?w=600&h=400&fit=crop"]
+      options: ["Quase nunca. Como mesmo sem fome.", "Às vezes. Mas a vontade vem da mente.", "Geralmente sim. Tenho fome de verdade.", "Não sei identificar."]
     },
     {
       q: "Em que situações você mais sente vontade de comer?",
-      options: ["Quando estou ansiosa, estressada ou triste.", "Durante o dia, normal e natural.", "À noite, quando fico sozinha.", "Quando estou próxima de comida."],
-      images: ["https://images.unsplash.com/photo-1544434711219-553eb213f72d?w=600&h=400&fit=crop"]
+      options: ["Quando estou ansiosa, estressada ou triste.", "Durante o dia, normal e natural.", "À noite, quando fico sozinha.", "Quando estou próxima de comida."]
     },
     {
       q: "Como você se sente DEPOIS de comer sem realmente estar com fome?",
-      options: ["Culpada, arrependida, vazia.", "Saciada e satisfeita.", "Um pouco melhor, mas depois a culpa vem.", "Nem penso sobre isso."],
-      images: ["https://images.unsplash.com/photo-1520763185298-1b434c919eba?w=600&h=400&fit=crop"]
+      options: ["Culpada, arrependida, vazia.", "Saciada e satisfeita.", "Um pouco melhor, mas depois a culpa vem.", "Nem penso sobre isso."]
     },
     {
       q: "Você consegue parar de comer quando começa?",
-      options: ["Não. Como até ficar muito cheia.", "Consigo parar, mas é difícil.", "Sim, com facilidade.", "Depende do momento."],
-      images: ["https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&h=400&fit=crop"]
+      options: ["Não. Como até ficar muito cheia.", "Consigo parar, mas é difícil.", "Sim, com facilidade.", "Depende do momento."]
     },
     {
       q: "Você come escondido ou discretamente?",
-      options: ["Sim, com frequência.", "Às vezes, quando estou em certos estados emocionais.", "Não, como normalmente.", "Prefiro não responder."],
-      images: ["https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=600&h=400&fit=crop"]
+      options: ["Sim, com frequência.", "Às vezes, quando estou em certos estados emocionais.", "Não, como normalmente.", "Prefiro não responder."]
     },
     {
       q: "Qual frase melhor descreve você?",
-      options: ["Minha mente me leva para comida quando estou ansiosa.", "Meu corpo me pede comida quando precisa de energia.", "Ambas, mas a ansiedade é mais forte.", "Não me identifico com nenhuma."],
-      images: ["https://images.unsplash.com/photo-1516321318423-f06f70504ab0?w=600&h=400&fit=crop"]
+      options: ["Minha mente me leva para comida quando estou ansiosa.", "Meu corpo me pede comida quando precisa de energia.", "Ambas, mas a ansiedade é mais forte.", "Não me identifico com nenhuma."]
     },
     {
       q: "Com que frequência isso acontece?",
-      options: ["Quase todos os dias.", "Algumas vezes por semana.", "Ocasionalmente.", "Raramente."],
-      images: ["https://images.unsplash.com/photo-1496517046620-ae3a03ecc861?w=600&h=400&fit=crop"]
+      options: ["Quase todos os dias.", "Algumas vezes por semana.", "Ocasionalmente.", "Raramente."]
     },
     {
       q: "O que você gostaria que mudasse?",
-      options: ["Entender por que como quando estou ansiosa.", "Ter controle sobre meus impulsos.", "Parar de me sentir culpada.", "Tudo acima."],
-      images: ["https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&h=400&fit=crop"]
+      options: ["Entender por que como quando estou ansiosa.", "Ter controle sobre meus impulsos.", "Parar de me sentir culpada.", "Tudo acima."]
     }
   ]
 
@@ -162,8 +154,6 @@ function EatingQuiz({ onComplete }) {
       </div>
 
       <div className="quiz-content">
-        <img src={questions[currentQuestion].images[0]} alt="Quiz" className="quiz-image" />
-        
         <div className="quiz-question-container">
           <h2 className="quiz-question">{questions[currentQuestion].q}</h2>
           
