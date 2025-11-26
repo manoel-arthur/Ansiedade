@@ -182,16 +182,27 @@ function OffersPage({ userInfo, onBack }) {
 
       {/* OFFER SECTION */}
       <section className="offer-section">
-        <h2>Seu acesso ao eBook</h2>
-        <div className="price-card">
-          <div className="price-badge">Preço Especial</div>
-          <div className="price-block">
-            <span className="anchor-price">R$ 49,90</span>
-            <span className="current-price">R$ 17,90</span>
-            <p className="price-note">Acesso imediato em PDF</p>
+        <h2>Escolha sua opção</h2>
+        <div className="price-cards-grid">
+          <div className="price-card">
+            <div className="price-badge">Básico</div>
+            <div className="price-block">
+              <span className="current-price">R$ 9,99</span>
+              <p className="price-note">Acesso ao guia completo em PDF</p>
+            </div>
+            <button className="btn-cta">COMPRAR AGORA</button>
+            <p className="btn-note">✨ Receba por email em 2 minutos</p>
           </div>
-          <button className="btn-cta">QUERO MEU eBOOK AGORA</button>
-          <p className="btn-note">✨ Você receberá por email em 2 minutos</p>
+
+          <div className="price-card featured">
+            <div className="price-badge">Recomendado</div>
+            <div className="price-block">
+              <span className="current-price">R$ 19,99</span>
+              <p className="price-note">Guia + Bônus: 7 dias de desafio</p>
+            </div>
+            <button className="btn-cta">COMPRAR AGORA</button>
+            <p className="btn-note">✨ Receba por email em 2 minutos</p>
+          </div>
         </div>
       </section>
 
